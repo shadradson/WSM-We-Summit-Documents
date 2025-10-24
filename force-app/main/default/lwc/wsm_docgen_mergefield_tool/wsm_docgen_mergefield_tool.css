@@ -23,10 +23,16 @@ input.wsm_noseeum {
     max-height: 40vh;
     overflow-y: scroll;
 }
+.fullpagesize {
+    height: 200vh !important;
+    display: block;
+    position: relative;
+}
 .followpage {
     background-color: #fff;
-    position: fixed;
-    bottom: 0;
+    position: sticky;
+    top: 140px;
+    padding: 0.5rem;
 }
 
 
